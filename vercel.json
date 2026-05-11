@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/memory", "destination": "/memory.html" },
+    { "source": "/shooter", "destination": "/shooter.html" }
+  ]
+}
